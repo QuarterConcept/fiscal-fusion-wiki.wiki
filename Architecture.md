@@ -1,0 +1,1 @@
+This page will contain the architecture of this application.
